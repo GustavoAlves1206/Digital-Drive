@@ -1,0 +1,362 @@
+.app-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+  }
+  
+  .main-content h2 {
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-container {
+    width: 100%;
+    max-width: 600px;
+    background: #f7f7f7;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .form-group {
+    margin-bottom: 1rem;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+  }
+  
+  .form-input {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .error {
+    color: red;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    display: block;
+  }
+  
+  .submit-btn {
+    background-color: #af4c4c;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .submit-btn:hover {
+    background-color: #45a049;
+  }
+  
+
+  .cadastro-container {
+    width: 360px;
+    margin: 50px auto;
+    font-family: Arial;
+    padding: 30px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    background: #fff;
+  }
+ 
+  h2 {
+    text-align: center;
+    margin-bottom: 25px;
+  }
+ 
+  .social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+ 
+  .social-login button {
+    padding: 10px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+ 
+ 
+  .separator {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+  }
+ 
+  .separator span {
+    background: #fff;
+    padding: 0 10px;
+    position: relative;
+    z-index: 1;
+  }
+ 
+  .separator::before {
+    content: "";
+    height: 1px;
+    width: 100%;
+    background: #ccc;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    z-index: 0;
+  }
+ 
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+ 
+  label {
+    margin-bottom: 5px;
+  }
+ 
+  input {
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+  }
+ 
+  span {
+    color: red;
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+ 
+  .btn-cadastrar {
+    background-color: #e50026f6;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+ 
+  .criar-conta-text {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+  }
+ 
+ /* Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Container principal */
+.carros-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 🔍 Barra de pesquisa moderna com ícone real no canto esquerdo */
+.search-bar {
+    display: flex;
+    justify-content: flex-start;
+    padding: 1rem 0;
+    margin-bottom: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.search-input-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    margin-left: 20px;
+}
+
+.search-input-wrapper input {
+    width: 100%;
+    padding: 12px 20px 12px 42px;
+    font-size: 1rem;
+    border-radius: 30px;
+    border: 2px solid #ccc;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease-in-out;
+    outline: none;
+}
+
+.search-input-wrapper input:focus {
+    border-color: #8400ff;
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(132, 0, 255, 0.2);
+}
+
+.search-icon {
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    transform: translateY(-50%);
+    font-size: 1.1rem;
+    color: gray;
+    pointer-events: none;
+}
+
+/* Cabeçalho */
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* Título de boas-vindas */
+.welcome-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    animation: fadeIn 2s ease-out;
+}
+
+/* Subtítulo de boas-vindas */
+.welcome-subtitle {
+    font-size: 1.5rem;
+    color: #555;
+    margin-top: 10px;
+    font-weight: 400;
+    animation: fadeIn 3s ease-out;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Galeria de carros */
+.carros-gallery {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.carro {
+    width: 30%;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.carro img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.carro h3 {
+    color: #8400ff;
+    margin: 15px 0;
+}
+
+.carro p {
+    color: #666;
+}
+
+.carro:hover {
+    transform: scale(1.05);
+}
+
+/* Formulário */
+.form-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #8400ff;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.form-group button {
+    width: 100%;
+    padding: 10px;
+    font-size: 1.2rem;
+    background-color: #8400ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.form-group button:hover {
+    background-color: #6600cc;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .carros-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .carro {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+
+    .search-input-wrapper input {
+        width: 90%;
+    }
+}
+
+

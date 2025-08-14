@@ -1,0 +1,26 @@
+{
+  "produto": [
+    {
+      "id": "",
+      "nome": "Civic",
+      "descricao": "Civic preto ",
+      "precovenda": "99,000"
+    }
+  ],
+  "categoria": [],
+  "usuario": [],
+  "veiculos": [
+    {
+      "nome": "Golf",
+      "descricao": "Não sei",
+      "versao": "1.6",
+      "quilometragem": "150.000",
+      "modelo": "Tsi",
+      "marca": "Volkswagen",
+      "cor": "Preto",
+      "precovenda": "89.990,90",
+      "imagem": "",
+      "id": "bfcd"
+    }
+  ]
+}
